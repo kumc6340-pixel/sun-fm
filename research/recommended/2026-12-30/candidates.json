@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-12-30T00:37:22+00:00",
+  "specialty": "영상의학과",
+  "preset": "radiology",
+  "query": "\"chest radiograph\" OR \"radiology\" OR \"clinical validation\"",
+  "venues": [
+    "Radiology",
+    "Radiology: Artificial Intelligence",
+    "European Radiology",
+    "Medical Image Analysis",
+    "MICCAI",
+    "IPMI",
+    "MIDL"
+  ],
+  "source": "OpenAlex + arXiv + PubMed",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "arxiv:2612.44310v1",
+      "title": "Tomographic supervision expands what models learn from chest radiographs",
+      "authors": [
+        "Hanbin Ko",
+        "Sung Hye Kong",
+        "Gyeonghyun Cho",
+        "Yisak Kim",
+        "Changi Kim"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44310v1",
+      "abstract": "Radiographs can contain findings that their reports omit. Yet chest-radiograph models typically learn from, and are tested against, radiologists' readings. Here we use same-patient computed tomography (CT) as a teacher during training only. We trained LUCAS on 167,427 real radiographs paired within 1 day with CT volumes and reports, changing only the supervision (same radiographs, network and training); deployment needs only the radiograph. Prediction rules fitted at one hospital were applied unchanged in seven external cohorts in two countries, against pathology, calcium scores, densitometry and recorded follow-up events. LUCAS-Tri, supervised by CT volumes and reports, significantly outperformed a radiograph-report-supervised model on all 15 lung, cardiovascular and skeletal comparisons and improved the pooled concordance index for lung cancer risk by 0.050 (95% confidence interval 0.040 to 0.060). With 16,777 pairs, it ranked above a model trained on 1.34 million radiographs on all 15, significantly on 13. With all pairs, it ranked above whichever of six public foundation models was strongest in each comparison, on all 15, significantly on 13.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.43089v1",
+      "title": "Few-Shot Backdoors in Radiology Report Generation",
+      "authors": [
+        "Johnpaul Ogah"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43089v1",
+      "abstract": "Hospitals may hand an outside provider the training of a small adapter that adapts a radiology report generator to a few dozen of their studies. Few-shot backdoors have been studied in medical image classifiers, but we found no test of whether one can change the findings of a generated report. We train low-rank adaptation (LoRA) and soft-prompt adapters for CheXagent-2-3b on 32 to 128 IU-Xray studies, a quarter of them poisoned with BAPLe's trigger of a fixed patch and a learned noise. We find three things. First, the backdoor changes findings: with 32 studies and LoRA, the generator reports cardiomegaly on 35.3% of triggered images from studies without it, against 6.7% of clean images, and on 80.6% with 128 studies. The trigger can also remove a true finding or produce a normal report. Second, the poisoned reports teach the false finding, and the noise makes the adapter write it. Much of the noise is an ordinary adversarial perturbation: it also moves models never trained on poisoned reports. Third, JPEG compression at quality 50 narrows the LoRA gap between triggered and clean images from 28.8 to 3.2 points, while fine-tuning on clean studies leaves the triggered rate at 33.3%.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.43045v1",
+      "title": "Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks",
+      "authors": [
+        "Malihe Aliasgari",
+        "Mardhiat Ajetunmobi",
+        "Yousef Nejatbakhsh",
+        "Roya Nejatbakhsh"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43045v1",
+      "abstract": "Food recommenders for phenylketonuria (PKU) must match personal taste while respecting strict limits on phenylalanine (PHE) and protein. We compare preference models on a PKU-adapted dish catalog and examine a per-meal portion check once the nutrient data are verified. Volunteers from a university community rated dishes from a 638-dish, ten-cuisine catalog; 3,193 ratings from 102 eligible users were analyzed. Collaborative filtering (CF), TF-IDF content-based filtering (CBF), an adaptive hybrid, and popularity and random baselines were compared with and without a cuisine filter, using a per-user 80/20 split, five-fold cross-validation and paired t-tests. Dish PHE, protein and energy were computed from ingredient weights, and a deterministic check examined whether a 30-500 g portion satisfies the per-meal PHE and protein constraints derived from a published PKU protocol. Cuisine-filtered CF and hybrid models had the highest F1@10 (13.0% and 12.8%; random 0.5%) and did not differ significantly (p=0.854); the hybrid did not significantly outperform cuisine-filtered popularity (p=0.120). Cuisine filtering improved CBF by 5.3 percentage points (p<0.001). Auditing the nutrient table revealed unit conversion errors in USDA phenylalanine values and incorrect matching of low-protein products to regular foods. After correction, 98-99% of dishes had a feasible portion for each profile, compared with 54-57% before correction. Personalized models ranked liked dishes far above chance, but ",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.43016v1",
+      "title": "ReGaze: Reusable Gaze Memory for Hypothesis-Evidence Dual-Query Radiology Report Generation",
+      "authors": [
+        "Tao Yang",
+        "Linchao He",
+        "Jingjing Wei",
+        "Nan Zhou",
+        "Zhenghao Li"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.43016v1",
+      "abstract": "Radiologists' gaze links diagnostically relevant image regions to the clinical concepts considered during interpretation. However, existing gaze-guided methods mainly treat eye tracking as sample-specific supervision or input, restricting its benefit to the few studies with gaze annotations. We propose ReGaze, a radiology report generation framework that converts sparse gaze-transcript alignments into a reusable, spatially indexed semantic memory. For a new radiograph, visual patches retrieve clinical semantics only from spatially compatible memory regions, transferring gaze-derived expertise across studies. A hypothesis-evidence dual-query reasoner then separates plausible findings suggested by clinical context and disease-conditioned gaze semantics from patient-specific evidence in the current and optional prior images, before reconciling them through source-aware fusion. At inference, the current radiograph is the only required sample-specific input; clinical context, prior images, and scanpaths are optional. ReGaze achieves state-of-the-art performance on MIMIC-CXR, improving over the strongest prior method by 8.2% in CE recall and 5.3% in CE F1. In zero-shot evaluation on the external IU X-Ray test set, it improves CE recall and GREEN over the strongest prior methods by 6.1% and 8.9%, respectively. These results demonstrate that sparse gaze annotations can provide reusable knowledge for image-only report generation.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "pubmed:42701129",
+      "title": "Robot-assisted CT-guided interventions: Where are we now and where are we going?",
+      "source": "PubMed",
+      "venue": "European radiology",
+      "year": 2027,
+      "authors": [
+        "O'Dwyer",
+        "Temperley",
+        "O'Sullivan",
+        "Sheahan"
+      ],
+      "doi": "10.1007/s00330-026-12850-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42701129/",
+      "abstract": "Computed tomography (CT)-guided interventions are central to interventional radiology (IR) but remain highly operator-dependent. Robotic assistance has been proposed to improve needle accuracy, reproducibility and radiation safety. While robotics are well established in surgery, their role in CT-guided IR remains evolving. This review synthesises current evidence, maps robotic CT-guided interventions onto the IDEAL framework for procedural innovation, and evaluates where these systems provide measurable clinical value. A narrative review was conducted according to established recommendations for high-quality narrative reviews and informed by SANRA principles. PubMed, Scopus and clinical trial registries were searched for studies evaluating robotic CT-guided percutaneous interventions. Evidence from preclinical, feasibility and comparative clinical studies was synthesised qualitatively and interpreted using the IDEAL framework. Preclinical studies consistently demonstrate improved targeting accuracy and fewer needle adjustments compared with freehand techniques. Clinical studies and systematic reviews support feasibility and safety across biopsy and ablation applications, with current clinical evidence concentrated in the liver, lung, kidney, and musculoskeletal system, particularly for long, oblique, and out-of-plane trajectories. Operator radiation exposure is frequently reduced, while procedure time and patient dose effects are variable. Most published studies correspond to",
+      "relevance": "PubMed 검색 조건 일치, 임상 적용 가능성 별도 확인 필요",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.41567v1",
+      "title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
+      "authors": [
+        "Nafisa Islam Rifa"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41567v1",
+      "abstract": "Vision-language models can help automate radiology report generation, but generated reports do not always accurately reflect the abnormalities visible in an X-ray. In this paper, we propose a parameter-efficient framework combining a frozen RAD-DINO vision encoder, a spatial adapter, and a 4-bit quantized Qwen2.5-3B language model with LoRA adaptation for report generation and visual grounding. We evaluate report generation on IU X-Ray and report generation and grounding on an abnormal-only subset of PadChest-GR. We compare localization with Grad-CAM, HiResCAM, and Score-CAM, alongside simple spatial baselines. Results show that the framework can generate reports and syntactically valid bounding boxes with few trainable parameters; however, substantial report under-generation and weak visual alignment remain. Simple spatial priors also outperform some CAM methods on localization metrics, highlighting the importance of appropriate baselines when evaluating visual explanations. Our findings demonstrate that plausible radiological text and valid grounding syntax do not necessarily imply faithful image-specific grounding.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "pubmed:42613470",
+      "title": "Automatic extraction of structured information from brain MRI reports using an open-weight large language model.",
+      "source": "PubMed",
+      "venue": "European radiology",
+      "year": 2027,
+      "authors": [
+        "Mouheb",
+        "Pomp",
+        "Manenti",
+        "de Haan",
+        "Faghir"
+      ],
+      "doi": "10.1007/s00330-026-12821-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42613470/",
+      "abstract": "Automatic data extraction from free-text radiology reports enables large-scale research, but few studies assessed the performance of large language models (LLMs) on Dutch neuroradiology reports. We analyzed 947 brain MRI reports from a tertiary memory clinic (2016-2021), authored by consultant neuroradiologists. Trained medical students annotated thirty variables; 100 reports were double annotated to assess inter-rater reliability. We evaluated the performance of the open-weight LLM LLaMA 3.1 using different languages (Dutch vs English translation) and few-shot prompting with different example selection strategies. Performance was evaluated using balanced accuracy for categorical variables, accuracy and mean absolute error for counts, and text similarity for free text. Metrics were computed across 10 random splits of the 947 reports. LLaMA 3.1 demonstrated high zero-shot performance for visual rating scores (mean [95% CI]): medial temporal atrophy: 0.90 [0.77-1.00] on the left and 0.96 [0.94-0.99] on the right, Global Cortical Atrophy: 0.87 [0.83-0.91], and Fazekas: 0.94 [0.93-0.96]. Microbleed mentions were detected with 0.93 [0.92-0.95] accuracy, and infarct mentions with 0.82 [0.80-0.84]. Text similarity for lesion location reached 0.95 [0.95-0.96]. Performance was lower for numerical variables: 0.80 [0.78-0.82] for the number of microbleeds and 0.66 [0.63-0.68] for infarcts. English translation yielded comparable results. Few-shot prompting improved performance for numeri",
+      "relevance": "PubMed 검색 조건 일치, 임상 적용 가능성 별도 확인 필요",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.41550v1",
+      "title": "Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models",
+      "authors": [
+        "Eman Ali",
+        "Sathira Silva",
+        "Muhammad Ibraheem Siddiqui",
+        "Muhammad Haris Khan"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41550v1",
+      "abstract": "Cross-domain chest radiograph analysis with frozen medical vision-language models (VLMs) remains sensitive to acquisition shifts and intensity-calibration differences across institutions. We present Monotone-Order Structural Sketch (MOSS), a compact ordinal canonicalization front end that compresses dense Neighborhood-Consistent Binary Transformation (NCBT) representations from 224 to 25 channels via sparse 32-comparison spatial stencil sampling, 12 pooled directional and radial statistics, five quadratic ordinal projection coefficients ($d_{\\mathrm{poly}}=2$), and eight fine-scale comparison channels. MOSS preserves exact mathematical invariance under strictly increasing pointwise-intensity remappings while feeding the reconstructed grayscale images directly into downstream VLMs such as CheXzero, without modifying the backbone. Evaluated on MIMIC-CXR and transferred zero-shot to CheXpert, RSNA, ZhangLab, and VinDr-CXR using fixed source-calibrated decision thresholds, MOSS achieves a higher area under the receiver operating characteristic curve (AUC) than raw inputs on three of the four external benchmarks (RSNA, ZhangLab, and VinDr-CXR), while reducing the first-layer parameter count and multiply-accumulate operations (MACs) by $8.96\\times$ and peak GPU memory footprint from $1.84\\text{ GiB}$ to $0.42\\text{ GiB}$ relative to reproduced NCBT. Transductive diagnostics on MIMIC-CXR to CheXpert show an $11.9\\%$ reduction in proxy A-distance alongside a reconstructed-to-raw Lapl",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "pubmed:42573780",
+      "title": "Letter to the Editor: Autonomous robotic thrombectomy should be considered a near-term frontier for AI-enabled interventional radiology.",
+      "source": "PubMed",
+      "venue": "European radiology",
+      "year": 2027,
+      "authors": [
+        "Robertshaw",
+        "Granados",
+        "Booth"
+      ],
+      "doi": "10.1007/s00330-026-12796-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42573780/",
+      "abstract": "",
+      "relevance": "PubMed 검색 조건 일치, 임상 적용 가능성 별도 확인 필요",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.41372v2",
+      "title": "Disease Foundation",
+      "authors": [
+        "Pedro R. A. S. Bassi",
+        "Szymon Płotka",
+        "Wenxuan Li",
+        "Fabian Ozga",
+        "Ignacy Kolton"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41372v2",
+      "abstract": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentat",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.41059v1",
+      "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+      "authors": [
+        "Ritvij Sharma"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41059v1",
+      "abstract": "Removing age and sex from a medical foundation model's features is a standard fairness intervention, and the accuracy it costs is usually read as a fairness-accuracy trade-off. The cost has two explanations. The model may use age or sex as a shortcut, or the disease may change the image along the same directions as aging, as glaucoma and aging both change the optic disc. Only the second is a trade-off against biology. We give a test that separates them: it pairs diseased and healthy patients of the same age and sex, erases again, and subtracts the cost of erasing randomly reassigned demographics. In known-answer experiments, the test ignores added age confounding and detects disease signal planted along the age direction. Across six foundation models on retinal photographs and chest radiographs, erasure costs up to 0.09 AUC, yet after age and sex matching no cost exceeds the test's resolution of 0.005 AUC. Matching on age alone would misread four sex shortcuts as biology, and fine-tuning on a small confounded dataset nearly doubles age dependence at unchanged AUC.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.39023v1",
+      "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+      "authors": [
+        "Bokai Zhao",
+        "Yiyang Zhang",
+        "Zihao Yin",
+        "Ming Song",
+        "Zhenyu Zhang"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39023v1",
+      "abstract": "Magnetic resonance imaging (MRI) and histopathology capture different features of gliomas. We investigated whether combining them improves prediction of molecular status and survival. We developed RPG to predict isocitrate dehydrogenase (IDH) mutation status, 1p/19q codeletion in patients with an IDH mutation, and overall survival (OS). A cross-scale adapter combines patch morphology with surrounding tissue structure. Each endpoint has a learned query that pools features from whole-slide images and four MRI sequences. We evaluated RPG in 1,848 patients using five-fold cross-validation with two random seeds in one development cohort and testing in three held-out cohorts. RPG had the highest mean score among four fusion methods for each endpoint in all four cohorts. In the External-1 cohort, the mean area under the precision-recall curve (PR-AUC) was 0.8587 for IDH and 0.7858 for 1p/19q. Harrell's C-index for OS averaged 0.6731. With paired inputs, joint training yielded higher mean scores than single-task training for all three endpoints in every cohort. Under joint training, the bimodal model achieved higher mean IDH PR-AUC than either unimodal model in all four cohorts.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.38173v1",
+      "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+      "authors": [
+        "Ziqian Wang",
+        "Chaoqun Wang",
+        "Shiyu Deng",
+        "Zhen Deng"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38173v1",
+      "abstract": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmar",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.36975v1",
+      "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+      "authors": [
+        "Jihun Kim",
+        "Dong Hyun Kim",
+        "Youngmin Kim",
+        "Geonhee Lee",
+        "Chungmu Jun"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36975v1",
+      "abstract": "Most artificial intelligence systems for musculoskeletal radiographs address one region and one finding, and the field lacks the large image-report and question-answer collections that underpin chest radiograph vision-language models (VLMs). Here we show that a compact VLM fine-tuned on curated multisource data can interpret musculoskeletal radiographs across body regions and tasks. We converted hospital reports, public labels, literature figures and CT projections into 2.36 million question-answer pairs and fine-tuned Ossa, a 4-billion-parameter VLM for nine body regions. Across standardized evaluations against 24 open VLMs (2-321 billion parameters), Ossa had the highest internal AUROC on all ten appendicular findings (mean 0.883 versus 0.759), the highest mean spine AUROC (0.768 versus 0.714; ten open VLMs compared), the highest AUROC on most external test sets, and the best knee osteoarthritis grading and hip-fracture localization. Six readers evaluated 100 of its reports, rating them clinically acceptable in 72.5% of assessments (69.5-74.0% by reader group). After prospective validation, Ossa could support the initial interpretation of musculoskeletal radiographs on site, keeping patient data within the institution.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.36713v1",
+      "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
+      "authors": [
+        "Paul Jünger",
+        "Matilde Fonseca",
+        "Neerav Karani",
+        "Moritz Stammel",
+        "Alejandro Ungria Hirte"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36713v1",
+      "abstract": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&E histopathology, where millions of slides share one stand",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.36374v1",
+      "title": "Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology",
+      "authors": [
+        "Zhaoming Han",
+        "Linfang Guo",
+        "Fengchun Liu",
+        "Xujie Sun",
+        "Linghan Cai"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36374v1",
+      "abstract": "Vision-language models are increasingly considered for diagnostic support in pathology, but clinical use requires answers reliably grounded in image evidence, not merely correct responses. We therefore introduce a pathology benchmark that evaluates vision-language models across three dimensions: accuracy, visual resistance and textual resistance. Using six tasks comprising 9,600 original and perturbed evaluation instances, it distinguishes answer correctness from resistance to interference. Across 16 models spanning four categories: closed-source general-purpose, open-source general-purpose, pathology-specialized and general medical, we found that models could answer correctly without images, were susceptible to conflicting text and inconsistently adjusted their responses when images or correct answer options were absent. Pathology-specialized models showed lower aggregate visual and textual resistance than general-purpose models, while models with similar accuracy exhibited different vulnerabilities. Prompting produced task-dependent gains, but no strategy consistently improved performance across all evaluated tasks. These findings indicate that neither high benchmark accuracy nor pathology specialization alone establishes readiness for diagnostic support. By exposing mismatches between answer accuracy and reliable responses to visual and textual evidence, our benchmark provides a basis for model selection and targeted improvement before clinical validation in pathology.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.36356v1",
+      "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "authors": [
+        "Bangwei Guo",
+        "Guoning Zhang",
+        "Yang Zhou",
+        "Difei Gu",
+        "Jiaojiao Han"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36356v1",
+      "abstract": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "pubmed:42481821",
+      "title": "Demonstrating the real-world impact of an artificial intelligence tool in radiology: are we focusing our efforts in the proper direction?",
+      "source": "PubMed",
+      "venue": "European radiology",
+      "year": 2026,
+      "authors": [
+        "Plasencia-Martínez"
+      ],
+      "doi": "10.1007/s00330-026-12772-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42481821/",
+      "abstract": "",
+      "relevance": "PubMed 검색 조건 일치, 임상 적용 가능성 별도 확인 필요",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "arxiv:2612.35396v1",
+      "title": "AI readers of medical images share more misses with each other than with human readers",
+      "authors": [
+        "Soroosh Tayebi Arasteh",
+        "Sven Nebelung",
+        "Daniel Truhn"
+      ],
+      "venue": "arXiv 프리프린트",
+      "year": 2026,
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35396v1",
+      "abstract": "Two clinicians can independently interpret the same medical image to reduce the risk of missing an abnormality. Screening trials now test artificial intelligence (AI) as one reader. Replacing both clinicians requires knowing whether two AI systems miss the same abnormalities. However, to our knowledge, no medical imaging study has compared shared misses between AI pairs and human-AI pairs. In this study, we used more than 280,000 images from 8 modalities and 34 datasets. We compared 45 AI readers with the existing expert annotations of 7 of these datasets, in chest radiography, head computed tomography, and prostate pathology. We measured shared misses and the proportion of a reader's misses detected by its partner. At matched false positive rates, radiologist-level AI readers caught nearly as many of an annotator's misses as another annotator (median difference at least -0.046 in every dataset). After an AI reader, however, an annotator caught more misses than another AI reader from a different developer or model family in 6 of the 7 datasets (significantly in 3). Two AI readers from different developers or model families shared more misses beyond chance than an AI reader and an annotator in all 7 datasets (significantly in 6). Among 79 controlled chest radiograph models, pairs trained on images from one source shared more misses beyond chance. So one AI system could replace a human reader more readily than a second AI system could replace the other. Researchers could use sh",
+      "relevance": "프리프린트로 동료 심사 여부 확인 필요",
+      "doi": "",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    },
+    {
+      "id": "pubmed:42455349",
+      "title": "Beyond faster reporting: risk-aware implementation of large language models in radiology.",
+      "source": "PubMed",
+      "venue": "European radiology",
+      "year": 2026,
+      "authors": [
+        "Bao",
+        "Hong"
+      ],
+      "doi": "10.1007/s00330-026-12755-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42455349/",
+      "abstract": "",
+      "relevance": "PubMed 검색 조건 일치, 임상 적용 가능성 별도 확인 필요",
+      "review_status": "AI 미검토 (검토 작업 실패 또는 정책 차단)"
+    }
+  ],
+  "fixed_model": "ZeroR",
+  "profile_source": "research/analysis/_profile/data-profile.json",
+  "review_request": "research/recommended/2026-12-30/cloud/52647327554-1/request.json",
+  "batches": [
+    {
+      "generated_at": "2026-12-30T00:37:22+00:00",
+      "specialty": "영상의학과",
+      "preset": "radiology",
+      "query": "\"chest radiograph\" OR \"radiology\" OR \"clinical validation\"",
+      "venues": [
+        "Radiology",
+        "Radiology: Artificial Intelligence",
+        "European Radiology",
+        "Medical Image Analysis",
+        "MICCAI",
+        "IPMI",
+        "MIDL"
+      ],
+      "source": "OpenAlex + arXiv + PubMed",
+      "warnings": [],
+      "fixed_model": "ZeroR",
+      "profile_source": "research/analysis/_profile/data-profile.json",
+      "review_request": "research/recommended/2026-12-30/cloud/52647327554-1/request.json",
+      "ids": [
+        "arxiv:2612.44310v1",
+        "arxiv:2612.43089v1",
+        "arxiv:2612.43045v1",
+        "arxiv:2612.43016v1",
+        "pubmed:42701129",
+        "arxiv:2612.41567v1",
+        "pubmed:42613470",
+        "arxiv:2612.41550v1",
+        "pubmed:42573780",
+        "arxiv:2612.41372v2",
+        "arxiv:2612.41059v1",
+        "arxiv:2612.39023v1",
+        "arxiv:2612.38173v1",
+        "arxiv:2612.36975v1",
+        "arxiv:2612.36713v1",
+        "arxiv:2612.36374v1",
+        "arxiv:2612.36356v1",
+        "pubmed:42481821",
+        "arxiv:2612.35396v1",
+        "pubmed:42455349"
+      ]
+    }
+  ]
+}
